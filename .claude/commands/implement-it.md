@@ -29,6 +29,7 @@ This rule guides the implementation of tasks in a methodical, step-by-step appro
 ## User Interaction
 
 When checking with the user after each step:
+
 - Summarize what was implemented
 - Explain how it fulfills the requirements
 - Ask specific questions about the implementation
